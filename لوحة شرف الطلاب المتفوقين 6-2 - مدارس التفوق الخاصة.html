@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة شرف اللغة الإنجليزية | Al-Tafawuq Private Schools</title>
+    <!-- تحميل Tailwind CSS للتصميم المتجاوب -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- تحميل خطوط جوجل للعربية والإنجليزية -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- مكتبة أيقونات Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- مكتبة Confetti للاحتفال -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        arabic: ['Cairo', 'sans-serif'],
+                        english: ['Plus Jakarta Sans', 'sans-serif'],
+                        serifEn: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        royal: {
+                            900: '#0a1128',
+                            800: '#121f45',
+                            700: '#1c316b',
+                        },
+                        gold: {
+                            300: '#fde08d',
+                            400: '#f5c748',
+                            500: '#d4af37',
+                            600: '#aa8822',
+                        }
+                    },
+                    animation: {
+                        'float': 'float 4s ease-in-out infinite',
+                        'shimmer': 'shimmer 2.5s linear infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        },
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% 0' },
+                            '100%': { backgroundPosition: '200% 0' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background: radial-gradient(circle at top center, #162654 0%, #0a1128 60%, #050814 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+        .gold-text-gradient {
+            background: linear-gradient(135deg, #fde08d 0%, #d4af37 50%, #f5c748 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .card-glass {
+            background: rgba(255, 255, 255, 0.04);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(212, 175, 55, 0.25);
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .card-glass:hover {
+            transform: translateY(-6px);
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(245, 199, 72, 0.7);
+            box-shadow: 0 15px 35px -5px rgba(212, 175, 55, 0.25);
+        }
+        @media print {
+            body {
+                background: white !important;
+                color: black !important;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-certificate {
+                border: 8px double #d4af37 !important;
+                box-shadow: none !important;
+                background: #fffdf7 !important;
+                color: #0a1128 !important;
+            }
+        }
+    </style>
+</head>
+<body class="text-white selection:bg-gold-500 selection:text-royal-900">
+
+    <!-- زخرفة خلفية خفيفة -->
+    <div class="fixed inset-0 pointer-events-none overflow-hidden z-0">
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl"></div>
+        <div class="absolute top-1/2 -left-24 w-80 h-80 bg-blue-500/10 rounded-full blur-3xl"></div>
+    </div>
+
+    <!-- الحاوية الرئيسية -->
+    <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+
+        <!-- ترويسة المدرسة والمعلم -->
+        <header class="text-center mb-12 sm:mb-16">
+            <!-- شارة المدرسة بالإنجليزية -->
+            <div class="inline-flex items-center gap-2.5 px-5 py-2 rounded-full bg-gold-500/10 border border-gold-500/30 mb-6 shadow-lg">
+                <i data-lucide="graduation-cap" class="w-5 h-5 text-gold-400"></i>
+                <span dir="ltr" class="font-english font-bold tracking-wider uppercase text-xs sm:text-sm text-gold-300">
+                    Al-Tafawuq Private Schools
+                </span>
+            </div>
+
+            <!-- أيقونة الكأس العائمة -->
+            <div class="flex justify-center mb-4">
+                <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-gradient-to-br from-gold-400 to-gold-600 p-0.5 shadow-2xl shadow-gold-500/30 animate-float">
+                    <div class="w-full h-full bg-royal-900 rounded-2xl flex items-center justify-center">
+                        <i data-lucide="trophy" class="w-10 h-10 sm:w-12 sm:h-12 text-gold-400"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- العنوان الرئيسي -->
+            <h1 class="text-3xl sm:text-5xl font-black mb-3 tracking-tight leading-tight">
+                لوحة شرف <span class="gold-text-gradient">المتفوقين</span>
+            </h1>
+            <p class="text-lg sm:text-2xl font-bold text-slate-200 mb-2">
+                الحاصلون على العلامة الكاملة في مذاكرة اللغة الإنجليزية
+            </p>
+            <p dir="ltr" class="font-serifEn italic text-gold-300/90 text-base sm:text-lg mb-6">
+                "Full Mark Achievers in the English Language Quiz"
+            </p>
+
+            <!-- بطاقة اسم المعلم بالإنجليزية -->
+            <div class="inline-flex flex-col sm:flex-row items-center gap-2 sm:gap-4 px-6 py-3 rounded-2xl bg-royal-800/80 border border-slate-700/80 shadow-xl">
+                <div class="flex items-center gap-2 text-slate-300 text-sm">
+                    <i data-lucide="award" class="w-4 h-4 text-gold-400"></i>
+                    <span>إشراف وتكريم الأستاذ:</span>
+                </div>
+                <span dir="ltr" class="font-english font-bold text-base sm:text-lg text-white tracking-wide">
+                    Mr. Mahmoud Al-Balkhi
+                </span>
+            </div>
+
+            <!-- أزرار تفاعلية -->
+            <div class="mt-8 flex flex-wrap justify-center gap-3 no-print">
+                <button onclick="triggerCelebration()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-gold-500 to-gold-400 text-royal-900 font-bold text-sm sm:text-base shadow-lg shadow-gold-500/25 hover:brightness-110 active:scale-95 transition cursor-pointer">
+                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                    <span>احتفال بالمتفوقين</span>
+                </button>
+            </div>
+        </header>
+
+        <!-- شبكة بطاقات الطلاب (9 طلاب تتوزع بشكل مثالي 3×3) -->
+        <main>
+            <div id="students-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- سيتم توليد البطاقات عبر JavaScript -->
+            </div>
+        </main>
+
+        <!-- تذييل الصفحة -->
+        <footer class="mt-16 pt-8 border-t border-slate-800/80 text-center text-slate-400 text-sm no-print">
+            <p class="mb-1 text-slate-300 font-semibold">نتمنى لكم دوام التفوق والنجاح الباهر</p>
+            <p dir="ltr" class="font-english text-xs text-slate-400">
+                English Department &bull; <span class="text-gold-400 font-semibold">Al-Tafawuq Private Schools</span> &bull; Supervised by <span class="text-white font-semibold">Mr. Mahmoud Al-Balkhi</span>
+            </p>
+        </footer>
+    </div>
+
+    <!-- نافذة عرض شهادة التقدير الفردية (Modal) -->
+    <div id="certificate-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="relative w-full max-w-2xl bg-[#fffdf7] text-royal-900 rounded-2xl p-6 sm:p-10 shadow-2xl border-8 border-double border-gold-500 print-certificate">
+            
+            <!-- زر الإغلاق -->
+            <button onclick="closeCertificate()" class="no-print absolute top-4 left-4 p-2 rounded-full bg-slate-200/80 hover:bg-slate-300 text-slate-700 transition cursor-pointer" title="إغلاق">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <!-- محتوى الشهادة -->
+            <div class="text-center">
+                <div class="flex justify-center mb-3">
+                    <i data-lucide="award" class="w-12 h-12 text-gold-600"></i>
+                </div>
+                
+                <p dir="ltr" class="font-english font-extrabold tracking-widest uppercase text-xs sm:text-sm text-royal-700 mb-1">
+                    Al-Tafawuq Private Schools
+                </p>
+                <h2 class="text-2xl sm:text-3xl font-black text-royal-900 mb-1">شهادة شكر وتقدير</h2>
+                <p dir="ltr" class="font-serifEn italic text-gold-600 font-semibold text-sm sm:text-base mb-6">
+                    Certificate of Excellence
+                </p>
+
+                <p class="text-slate-600 text-sm sm:text-base mb-2">تتقدم إدارة المدرسة وقسم اللغة الإنجليزية بأحر التهاني للطالب/ة المتميز/ة:</p>
+                
+                <div class="my-4 py-3 px-6 bg-gold-500/10 border-y-2 border-gold-500/40 rounded-xl">
+                    <h3 id="cert-student-name" class="text-2xl sm:text-4xl font-black text-royal-900"></h3>
+                    <p id="cert-student-en" dir="ltr" class="font-english font-semibold text-sm text-royal-700 mt-1"></p>
+                </div>
+
+                <p class="text-slate-700 text-sm sm:text-base leading-relaxed max-w-lg mx-auto mb-8">
+                    وذلك لحصوله/ا على <strong>العلامة الكاملة (100%)</strong> في مذاكرة اللغة الإنجليزية، متمنين له/ا مزيداً من التقدم والإبداع العلمي.
+                </p>
+
+                <!-- التوقيع -->
+                <div class="flex flex-col sm:flex-row justify-between items-center gap-4 pt-4 border-t border-slate-200 text-sm">
+                    <div class="text-center sm:text-right">
+                        <span class="block text-xs text-slate-500">المادة الدراسية</span>
+                        <span dir="ltr" class="font-english font-bold text-royal-800">English Language</span>
+                    </div>
+                    <div class="text-center sm:text-left">
+                        <span class="block text-xs text-slate-500">مدرس المادة</span>
+                        <span dir="ltr" class="font-english font-bold text-royal-900 text-base">Mr. Mahmoud Al-Balkhi</span>
+                    </div>
+                </div>
+
+                <!-- زر الطباعة -->
+                <div class="mt-8 no-print">
+                    <button onclick="window.print()" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-xl bg-royal-900 text-white font-bold text-sm hover:bg-royal-800 transition shadow-md cursor-pointer">
+                        <i data-lucide="printer" class="w-4 h-4"></i>
+                        <span>طباعة الشهادة</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // قائمة الطلاب المتفوقين بالاسم العربي والإنجليزي (9 طلاب)
+        const topStudentsGroup4 = [
+            { ar: "مريم العزام", en: "Maryam Al-Azzam" },
+            { ar: "ريم الصالح", en: "Reem Al-Saleh" },
+            { ar: "ملك الجباوي", en: "Malak Al-Jabawi" },
+            { ar: "ليال القرفان", en: "Layal Al-Qarfan" },
+            { ar: "محمد المبارك", en: "Mohammad Al-Mubarak" },
+            { ar: "أحمد هاني الجلم", en: "Ahmad Hani Al-Jalam" },
+            { ar: "حسان السخني", en: "Hassan Al-Sukhni" },
+            { ar: "أحمد الجباوي", en: "Ahmad Al-Jabawi" },
+            { ar: "يزن القويدر", en: "Yazan Al-Quwaider" }
+        ];
+
+        // دالة عرض بطاقات الطلاب (9 بطاقات تتوزع 3×3 بشكل مثالي)
+        function renderStudents() {
+            const grid = document.getElementById('students-grid');
+            grid.innerHTML = topStudentsGroup4.map((student) => {
+                return `
+                <div class="card-glass rounded-2xl p-6 relative overflow-hidden group">
+                    <!-- شريط علوي ذهبي -->
+                    <div class="absolute top-0 inset-x-0 h-1 bg-gradient-to-r from-transparent via-gold-400 to-transparent opacity-75"></div>
+                    
+                    <div class="flex items-start justify-between mb-4">
+                        <!-- أيقونة النجمة / الوسام -->
+                        <div class="w-12 h-12 rounded-xl bg-gold-500/15 border border-gold-500/30 flex items-center justify-center text-gold-400 group-hover:scale-110 transition-transform">
+                            <i data-lucide="star" class="w-6 h-6 fill-gold-400/20"></i>
+                        </div>
+                        
+                        <!-- شارة العلامة الكاملة -->
+                        <span dir="ltr" class="font-english inline-flex items-center gap-1 px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30">
+                            <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+                            100% FULL MARK
+                        </span>
+                    </div>
+
+                    <!-- اسم الطالب -->
+                    <h2 class="text-2xl font-extrabold text-white mb-1 group-hover:text-gold-300 transition-colors">
+                        ${student.ar}
+                    </h2>
+                    <p dir="ltr" class="font-english text-sm font-medium text-slate-400 mb-5">
+                        ${student.en}
+                    </p>
+
+                    <!-- زر عرض الشهادة -->
+                    <button onclick="openCertificate('${student.ar}', '${student.en}')" class="w-full py-2.5 px-4 rounded-xl bg-white/5 hover:bg-gold-500 hover:text-royal-900 border border-white/10 hover:border-gold-400 text-slate-200 font-bold text-sm flex items-center justify-center gap-2 transition-all cursor-pointer">
+                        <i data-lucide="file-badge" class="w-4 h-4"></i>
+                        <span>عرض شهادة التقدير</span>
+                    </button>
+                </div>
+                `;
+            }).join('');
+
+            // تفعيل أيقونات Lucide
+            lucide.createIcons();
+        }
+
+        // فتح نافذة الشهادة
+        function openCertificate(arName, enName) {
+            document.getElementById('cert-student-name').textContent = arName;
+            document.getElementById('cert-student-en').textContent = enName;
+            const modal = document.getElementById('certificate-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            triggerCelebration();
+        }
+
+        // إغلاق نافذة الشهادة
+        function closeCertificate() {
+            const modal = document.getElementById('certificate-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // إطلاق قصاصات الاحتفال
+        function triggerCelebration() {
+            if (typeof confetti === 'function') {
+                confetti({
+                    particleCount: 80,
+                    spread: 70,
+                    origin: { y: 0.6 },
+                    colors: ['#f5c748', '#d4af37', '#ffffff', '#38bdf8']
+                });
+            }
+        }
+
+        // تشغيل الدوال عند تحميل الصفحة
+        window.addEventListener('DOMContentLoaded', () => {
+            renderStudents();
+            setTimeout(triggerCelebration, 500);
+        });
+
+        // إغلاق النافذة عند النقر خارجها
+        document.getElementById('certificate-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeCertificate();
+            }
+        });
+    </script>
+</body>
+</html>
